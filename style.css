@@ -1,0 +1,115 @@
+
+
+ Universal Styling 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f7fb;
+    color: #222;
+}
+
+/* Navigation */
+/* nav {
+    background-color: #101828;
+    padding: 18px 30px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+} */
+
+/* Navigation margin */
+nav table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Navigation Links */
+/* nav a {
+    color: rgb(247, 243, 243);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 15px;
+    display: inline-block;
+    transition: 0.3s;
+} */
+
+/* Hover Effect */
+/* when hover on navbar a */
+nav a:hover {
+    color: #38bdf8;
+    background-color: #263449;
+    border-radius: 6px;
+}
+
+
+body {
+    background-color: #f1f5f9;
+    font-family: Arial;
+    margin: 0;
+}
+/* Nav Design */
+nav {
+    background-color: #101828;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+
+/* nav a:hover {
+    color: #38bdf8;
+} */
+
+h1 {
+    color: #101828;
+}
+
+form table {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0px 3px 15px #cccccc;
+}
+
+input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1e40af;
+}
+
+/* Product Page */
+
+body {
+    background-color: #f1f5f9;
+    font-family: Arial;
+    margin: 0;
+}
+.btn-shop {
+    display:block;
+    margin: auto;
+}
+
+.imgAbout{
+    margin-left: 30%;
+}
